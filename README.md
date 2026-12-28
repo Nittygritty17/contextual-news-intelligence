@@ -1,9 +1,7 @@
-# NewsFindr-agentic-ai
-Personalized AI-powered news discovery using Agentic AI, LangChain, SQL agents, real-time search and LLM-based summarization.
 
-# NewsFindr — Agentic AI News Discovery
+# Contextual News Intelligence — SQL & LLM Agents
 
-An intelligent, personalized news discovery system leveraging Agentic AI, Large Language Models, SQL agents and real-time web search.
+Personalized news intelligence system integrating SQL-based retrieval, LLM agents, real-time search, contextual ranking and automated summarization.
 
 ## Project Overview
 
