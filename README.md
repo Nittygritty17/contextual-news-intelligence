@@ -58,7 +58,7 @@ Search results change over time, and source filtering does not guarantee factual
 
 ## Academic Context
 
-Developed as part of the Post Graduate Program in AI & Machine Learning through UT Austin and Great Learning.
+Developed as part of the Post Graduate Program in AI & Machine Learning through University of Texas, Austin.
 
 ## Author
 
